@@ -90,5 +90,5 @@ Protfolio/
 - **Email**: [iadityaraj1407@gmail.com](mailto:iadityaraj1407@gmail.com)
 - **Phone**: [+91 9570119979](tel:+919570119979)
 - **Location**: Bengaluru, Karnataka, India
-- **Link**: [https://protfolio-adityaraj.vercel.app] 
+- **Link**: [https://iadityaraj-protfolio.vercel.app/](https://iadityaraj-protfolio.vercel.app/)
 
