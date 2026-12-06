@@ -13,8 +13,8 @@ A state-of-the-art personal portfolio application built in **modern Java (JDK 26
    - **Metrics Ribbon**: 2+ Years Exp, 60x Pipeline Acceleration, 7+ Enterprise Apps, 99%+ Uptime, 500+ LeetCode/GFG Problems Solved, 200+ Production Incidents Resolved.
    - **About Me**: Narrative on enterprise systems engineering, cloud architectures, and governance.
    - **Work Experience**: Interactive timeline detailing roles at **Capgemini** (*Senior Software Engineer & Software Engineer for Client: APTIV / Versigent*) and **Celebal Technology** (*Node.js Developer Intern*).
-   - **Technical Skills Matrix**: Filterable grid (Backend & Java, Cloud & Low-Code, Databases, Frontend & Tools) with proficiency ratings.
-   - **Projects Showcase**: Electricity Billing System (Java, Swing, MongoDB), Employee Management Website (Node.js, Express, MongoDB), and Cloud Pipeline Automator (GCP Cloud Composer, Airflow).
+   - **Technical Skills Matrix**: Filterable grid (Languages & Backend, Cloud & Data, Databases & Frontend, Tools & Fundamentals) with proficiency ratings.
+   - **Projects Showcase**: Employee Management System (Node.js, Express, MongoDB), Cloud Data Pipeline Optimizer (GCP Cloud Composer, Airflow, BigQuery), and Microsoft Graph API Sync Engine (Java, Spring Boot, OAuth 2.0).
    - **Certifications & Accreditations**: Capgemini Certified Java Full Stack (React), Microsoft Azure AI Fundamentals (AI-900), Microsoft Azure Fundamentals (AZ-900), AWS Certified Cloud Practitioner, and Capgemini 'Champion' recognition.
    - **Education**: B.Tech in Computer Engineering from Lovely Professional University (LPU), CGPA 7.79 / 10.
    - **Official Resume Viewer**: In-browser preview modal and 1-click PDF download (`Aditya_Raj_Resume.pdf`).
@@ -86,8 +86,8 @@ Protfolio/
 
 ## 📬 Contact & Socials
 
-- **LinkedIn**: [linkedin.com/in/iadityaraj1412](https://www.linkedin.com/in/iadityaraj1412)
-- **Email**: [iadityaraj1412@gmail.com](mailto:iadityaraj1412@gmail.com)
+- **LinkedIn**: [linkedin.com/in/iadityaraj1407](https://www.linkedin.com/in/iadityaraj1407)
+- **Email**: [iadityaraj1407@gmail.com](mailto:iadityaraj1407@gmail.com)
 - **Phone**: [+91 9570119979](tel:+919570119979)
 - **Location**: Bengaluru, Karnataka, India
 - **Link**: [https://protfolio-adityaraj.vercel.app] 

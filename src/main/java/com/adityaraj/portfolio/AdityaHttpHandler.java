@@ -104,17 +104,18 @@ public class AdityaHttpHandler implements HttpHandler {
         String profileJson = """
         {
           "name": "Aditya Raj",
-          "title": "Senior Software Engineer",
-          "tagline": "Java | Full-Stack | Google AppSheet | GCP",
+          "title": "Backend Software Engineer",
+          "tagline": "Java, Spring Boot, Microservices, GCP, Distributed Pipelines",
           "location": "Bengaluru, Karnataka, India",
-          "email": "iadityaraj1412@gmail.com",
+          "email": "iadityaraj1407@gmail.com",
           "phone": "+91 9570119979",
-          "linkedin": "https://www.linkedin.com/in/iadityaraj1412",
-          "github": "https://github.com/iadityaraj1412",
+          "linkedin": "https://www.linkedin.com/in/iadityaraj1407",
+          "github": "https://github.com/iadityaraj1407",
           "stats": {
             "experience": "2+ Years",
             "speedup": "60x GCP Optimization",
-            "appsMaintained": "7+ Enterprise Apps",
+            "usersServed": "2,000+ Enterprise Users",
+            "appsMaintained": "7+ Production Systems",
             "uptime": "99%+",
             "dsaSolved": "500+ LeetCode/GFG",
             "incidentsResolved": "200+ (30% Defect Cut)"

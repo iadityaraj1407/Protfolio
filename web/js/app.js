@@ -17,10 +17,10 @@ function initHeroTyping() {
   if (!typedElem) return;
 
   const titles = [
-    'Senior Java & Cloud Engineer',
-    'Spring Boot & Microservices Specialist',
-    'Google Cloud Platform & AppSheet Expert',
-    '60x Pipeline Optimization Engineer',
+    'Backend Software Engineer',
+    'Java, Spring Boot & Microservices Specialist',
+    'GCP & Distributed ETL Pipelines Engineer',
+    '60x Apache Airflow Pipeline Optimizer',
     '500+ LeetCode & GFG Problem Solver'
   ];
 
@@ -133,13 +133,13 @@ window.handleContactSubmit = function () {
   setTimeout(() => {
     statusDiv.innerHTML = `
       <div style="color: #34d399; margin-top: 10px;">
-        ✓ Thank you, ${name}! Your message is queued. Opening your email client to dispatch directly to <strong>iadityaraj1412@gmail.com</strong>...
+        ✓ Thank you, ${name}! Your message is queued. Opening your email client to dispatch directly to <strong>iadityaraj1407@gmail.com</strong>...
       </div>
     `;
 
     const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
     const body = encodeURIComponent(`Hi Aditya,\n\nName: ${name}\nEmail: ${email}\n\nMessage:\n${msg}`);
-    window.location.href = `mailto:iadityaraj1412@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:iadityaraj1407@gmail.com?subject=${subject}&body=${body}`;
   }, 600);
 };
 
@@ -335,8 +335,8 @@ function initAIChatbot() {
       reply: "### 👋 Hello! I'm Aditya's AI Assistant\n\nI have complete knowledge of **Aditya Raj's resume, enterprise experience at Capgemini, 60x pipeline optimization, certifications, and projects**.\n\nAsk me anything or pick a quick suggestion below!",
       links: [
         { label: "📄 Download Resume", url: "/api/resume", type: "download" },
-        { label: "💼 LinkedIn", url: "https://www.linkedin.com/in/iadityaraj1412", type: "external" },
-        { label: "📧 Email Aditya", url: "mailto:iadityaraj1412@gmail.com", type: "email" }
+        { label: "💼 LinkedIn", url: "https://www.linkedin.com/in/iadityaraj1407", type: "external" },
+        { label: "📧 Email Aditya", url: "mailto:iadityaraj1407@gmail.com", type: "email" }
       ],
       suggestions: [
         "Tell me about your Capgemini experience",
@@ -412,9 +412,9 @@ function escapeHtml(str) {
    ========================================================================== */
 function getClientSideBotResponse(rawQuery) {
   const q = (rawQuery || '').trim().toLowerCase();
-  const LINKEDIN_URL = "https://www.linkedin.com/in/iadityaraj1412";
-  const GITHUB_URL = "https://github.com/iadityaraj1412";
-  const EMAIL_URL = "mailto:iadityaraj1412@gmail.com";
+  const LINKEDIN_URL = "https://www.linkedin.com/in/iadityaraj1407";
+  const GITHUB_URL = "https://github.com/iadityaraj1407";
+  const EMAIL_URL = "mailto:iadityaraj1407@gmail.com";
   const PHONE_URL = "tel:+919570119979";
   const RESUME_URL = "assets/Aditya_Raj_Resume.pdf";
 
@@ -434,7 +434,7 @@ function getClientSideBotResponse(rawQuery) {
   // 1. Greetings
   if (matchesAny(q, "hi", "hello", "hey", "hola", "namaste", "greetings", "good morning", "good evening", "what's up")) {
     return {
-      reply: "### 👋 Hello! I'm Aditya's AI Assistant\n\nI know every detail about **Aditya Raj** — his work at **Capgemini (Client: APTIV)**, technical skills in **Java, Spring Boot, GCP & AppSheet**, major achievements like his **60x pipeline acceleration**, certifications, projects, and contact info!\n\nWhat would you like to know about Aditya?",
+      reply: "### 👋 Hello! I'm Aditya's AI Assistant\n\nI know every detail about **Aditya Raj** — his work as **Senior Software Engineer at Capgemini (Client: APTIV / Versigent)**, backend expertise in **Java, Spring Boot, Microservices, GCP & Distributed Pipelines**, major achievements like his **60x Apache Airflow speedup**, certifications, projects, and contact info!\n\nWhat would you like to know about Aditya?",
       links: [
         { label: "📄 Download Resume", url: RESUME_URL, type: "download" },
         { label: "💼 View LinkedIn", url: LINKEDIN_URL, type: "external" },
@@ -453,7 +453,7 @@ function getClientSideBotResponse(rawQuery) {
   // 2. Resume / CV
   if (matchesAny(q, "resume", "cv", "curriculum vitae", "download resume", "view resume", "pdf", "profile doc")) {
     return {
-      reply: "### 📄 Aditya Raj's Resume\n\nYou can view or download Aditya's official resume directly right here. It highlights his **2+ years of experience** as a Senior Software Engineer at Capgemini, expertise in Java, Spring Boot, Google Cloud Platform, and 60x pipeline optimization achievements.",
+      reply: "### 📄 Aditya Raj's Resume\n\nYou can view or download Aditya's official resume directly right here. It highlights his **2+ years of experience** as a Backend / Senior Software Engineer at Capgemini serving 2,000+ users, expertise in Java, Spring Boot, Microservices, GCP, and 60x Airflow pipeline optimization achievements.",
       links: [
         { label: "📥 Download Resume (PDF)", url: RESUME_URL, type: "download" },
         { label: "🔗 View LinkedIn Profile", url: LINKEDIN_URL, type: "external" }
@@ -465,7 +465,7 @@ function getClientSideBotResponse(rawQuery) {
   // 3. Contact & Socials
   if (matchesAny(q, "contact", "email", "phone", "number", "mobile", "linkedin", "social", "github", "reach", "hire", "call", "location", "address", "city", "bangalore", "bengaluru")) {
     return {
-      reply: "### 📬 Get in Touch with Aditya Raj\n\nAditya is currently based in **Bengaluru, Karnataka, India** and is open to opportunities as a **Senior Software Engineer / Java Full-Stack Specialist**.\n\n- 📧 **Email**: [iadityaraj1412@gmail.com](mailto:iadityaraj1412@gmail.com)\n- 📱 **Phone**: [+91 9570119979](tel:+919570119979)\n- 💼 **LinkedIn**: [linkedin.com/in/iadityaraj1412](https://www.linkedin.com/in/iadityaraj1412)\n- 🐙 **GitHub**: [github.com/iadityaraj1412](https://github.com/iadityaraj1412)\n- 📍 **Location**: Bengaluru, Karnataka, India",
+      reply: "### 📬 Get in Touch with Aditya Raj\n\nAditya is currently based in **Bengaluru, Karnataka, India** and is open to opportunities as a **Backend / Senior Software Engineer (Java, Spring Boot, Microservices, GCP)**.\n\n- 📧 **Email**: [iadityaraj1407@gmail.com](mailto:iadityaraj1407@gmail.com)\n- 📱 **Phone**: [+91 9570119979](tel:+919570119979)\n- 💼 **LinkedIn**: [linkedin.com/in/iadityaraj1407](https://www.linkedin.com/in/iadityaraj1407)\n- 🐙 **GitHub**: [github.com/iadityaraj1407](https://github.com/iadityaraj1407)\n- 📍 **Location**: Bengaluru, Karnataka, India",
       links: [
         { label: "📧 Send an Email", url: EMAIL_URL, type: "email" },
         { label: "💼 Connect on LinkedIn", url: LINKEDIN_URL, type: "external" },
@@ -477,9 +477,9 @@ function getClientSideBotResponse(rawQuery) {
   }
 
   // 4. 60x Airflow Optimization & Achievements
-  if (matchesAny(q, "60x", "airflow", "cloud composer", "optimization", "optimise", "pipeline", "speedup", "dag", "performance", "achievement", "award", "champion")) {
+  if (matchesAny(q, "60x", "airflow", "cloud composer", "optimization", "optimise", "pipeline", "speedup", "dag", "performance", "achievement", "award", "champion", "oauth", "graph api")) {
     return {
-      reply: "### ⚡ 60x Pipeline Acceleration & Major Achievements\n\nAditya engineered standout performance optimizations and critical migrations at **Capgemini** (Client: APTIV / Versigent):\n\n1. 🚀 **60x GCP Data Pipeline Optimization**:\n   - Refactored complex Apache Airflow (Google Cloud Composer) DAG logic.\n   - Implemented task parallelisation and optimised query execution, slashing end-to-end processing time **from 90 minutes down to just 90 seconds** (a 60x improvement!).\n\n2. 🛡️ **Microsoft Graph API Migration**:\n   - Seamlessly migrated legacy SharePoint file-transfer scheduler jobs to Microsoft Graph API ahead of Microsoft's April 2026 legacy authentication deprecation, eliminating downtime and hardening security.\n\n3. 🏆 **Capgemini 'Champion' Award**:\n   - Recognized with the prestigious Capgemini 'Champion' title for consistently high-quality technical delivery and exceeding client satisfaction benchmarks.\n\n4. 🛠️ **Production Reliability & Incident Management**:\n   - Resolved **200+ production incidents** with in-depth root cause analysis (RCA), cutting recurring failures by **30%** while maintaining **99%+ uptime** across 7+ enterprise Java Spring Boot and Google AppSheet apps.",
+      reply: "### ⚡ 60x Pipeline Acceleration & Major Achievements\n\nAditya engineered standout performance optimizations and critical migrations at **Capgemini** (Client: APTIV / Versigent):\n\n1. 🚀 **60x GCP Data Pipeline Optimization**:\n   - Refactored Apache Airflow (Cloud Composer) DAG architecture and parallelized ETL task execution on GCP.\n   - Slashed end-to-end processing latency **by 60x (90 minutes down to 90 seconds)**.\n\n2. 🛡️ **Microsoft Graph API (OAuth 2.0) Migration**:\n   - Migrated legacy SharePoint file-transfer schedulers to **Microsoft Graph API (OAuth 2.0)** ahead of Microsoft's April 2026 legacy authentication deprecation, hardening API security across automated sync jobs.\n\n3. 🏆 **Capgemini 'Champion' Award**:\n   - Earned the Capgemini 'Champion' recognition for technical delivery across a 20+ member engineering team.\n\n4. 🛠️ **Production Reliability & Incident Management**:\n   - Resolved **200+ production incidents** via root cause analysis (RCA) and deployed automated safeguards, reducing recurring failures by **30%** while sustaining **99%+ uptime** across 7+ enterprise Java Spring Boot & cloud workflow apps serving **2,000+ users**.",
       links: [
         { label: "📄 Verify in Resume", url: RESUME_URL, type: "download" },
         { label: "💼 View Experience on LinkedIn", url: LINKEDIN_URL, type: "external" }
@@ -491,7 +491,7 @@ function getClientSideBotResponse(rawQuery) {
   // 5. Work Experience
   if (matchesAny(q, "experience", "work", "job", "career", "company", "companies", "capgemini", "aptiv", "celebal", "versigent", "senior software engineer", "history", "role", "current role")) {
     return {
-      reply: "### 💼 Professional Experience Overview (2+ Years)\n\nAditya Raj is a **Senior Software Engineer** with extensive expertise across Java, Spring Boot, Google Cloud Platform, and enterprise workflow automation:\n\n**1. Capgemini — Senior Software Engineer** *(Client: APTIV / Versigent)*\n*Bengaluru, Karnataka | Jul 2026 – Present*\n- Oversees 24/7 production support and feature enhancements for **7+ enterprise Java Spring Boot & Google AppSheet applications** with **99%+ uptime**.\n- Migrated critical SharePoint file-transfer scheduler jobs to **Microsoft Graph API**.\n- Slashed GCP data pipeline processing runtime from **90 minutes to 90 seconds (60x speedup)** via Apache Airflow DAG refactoring.\n- Resolved **200+ production tickets** with proactive RCA, cutting recurring defects by 30%.\n\n**2. Capgemini — Software Engineer** *(Client: APTIV)*\n*Bengaluru, Karnataka | Oct 2024 – Jun 2026*\n- Built enterprise backend microservices and REST APIs using **Java and Spring Boot**.\n- Developed enterprise workflow automation apps with **Google AppSheet**.\n- Automated third-party API data ingestion pipelines.\n- Awarded the **Capgemini 'Champion' recognition** for technical excellence.\n\n**3. Celebal Technology — Node.JS Developer Intern**\n*Remote | Jun 2023 – Aug 2023*\n- Engineered RESTful backend services in Node.js & Express.js.\n- Designed MongoDB schema architectures for optimal read/write throughput.",
+      reply: "### 💼 Professional Experience Overview (2+ Years)\n\nAditya Raj is a **Backend / Senior Software Engineer** with expertise across Java, Spring Boot, Microservices, and distributed GCP pipelines:\n\n**1. Capgemini — Senior Software Engineer** *(Client: APTIV / Versigent)*\n*Bengaluru, India | Jul 2026 – Present*\n- Refactored Apache Airflow (Cloud Composer) DAG architecture and parallelized ETL tasks on GCP, cutting latency by **60x (90 mins to 90 secs)**.\n- Migrated legacy SharePoint file-transfer schedulers to **Microsoft Graph API (OAuth 2.0)**.\n- Maintained and enhanced **7+ enterprise Java Spring Boot** & cloud workflow apps serving **2,000+ users** with **99%+ uptime**.\n- Resolved **200+ production incidents** via RCA and automated safeguards, reducing recurring failures by **30%**.\n\n**2. Capgemini — Software Engineer** *(Client: APTIV)*\n*Bengaluru, India | Oct 2024 – Jun 2026*\n- Engineered scalable backend services and workflow integrations using **Java, Spring Boot, RESTful APIs, and SQL** for **2,000+ enterprise users**.\n- Integrated **3+ external REST APIs** and third-party services to automate data ingestion pipelines.\n- Reviewed PRs, enforced OOP standards, and contributed to CI/CD pipelines across a **20+ member engineering team**, earning the **Capgemini 'Champion' recognition**.\n\n**3. Celebal Technology — Node.js Developer Intern**\n*Remote | Jun 2023 – Aug 2023*\n- Developed RESTful backend APIs with **Node.js and Express.js** and designed **MongoDB** document schemas and indexes.\n- Applied asynchronous JavaScript (**async/await**) patterns for non-blocking I/O operations.",
       links: [
         { label: "📄 View Full Resume", url: RESUME_URL, type: "download" },
         { label: "💼 Visit LinkedIn", url: LINKEDIN_URL, type: "external" }
@@ -501,22 +501,22 @@ function getClientSideBotResponse(rawQuery) {
   }
 
   // 6. Skills
-  if (matchesAny(q, "skill", "skills", "tech", "stack", "technology", "technologies", "java", "spring", "spring boot", "backend", "frontend", "database", "gcp", "cloud", "appsheet", "react", "node", "express", "mongodb", "sql", "microservice", "tools")) {
+  if (matchesAny(q, "skill", "skills", "tech", "stack", "technology", "technologies", "java", "spring", "spring boot", "backend", "frontend", "database", "gcp", "cloud", "react", "node", "express", "mongodb", "sql", "microservice", "tools")) {
     return {
-      reply: "### 💻 Technical Skills & Core Competencies\n\nAditya possesses deep full-stack and cloud engineering proficiency:\n\n- ☕ **Programming Languages**: Java (Java 8 to 26), SQL, JavaScript, HTML5, CSS3\n- 🍃 **Backend Frameworks**: Spring Framework, Spring Boot, Node.js, Express.js, REST APIs, MVC, JDBC, Microservices\n- ☁️ **Cloud & Low-Code**: Google Cloud Platform (GCP), Google AppSheet, GenAI, Cloud Composer, BigQuery, Apache Airflow, Microsoft Azure, AWS\n- 🗄️ **Databases**: MongoDB, Microsoft SQL Server, Database Schema Design, Indexing & Query Tuning\n- ⚛️ **Frontend**: React.js, Java Swing, AWT, Modern Responsive Web Design\n- 🛠️ **Tools & Platforms**: Git, Postman, Visual Studio Code, Eclipse, Android Studio, Flutter, ServiceNow\n- 🧠 **Methodologies & Concepts**: Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), System Design, Agile/Scrum, CI/CD\n- 🎯 **Core Competencies**: Production Support, Incident Management (200+ RCA), API Integration, Workflow Automation, Performance Tuning",
+      reply: "### 💻 Technical Skills & Core Competencies\n\nAditya possesses deep backend, cloud, and data engineering proficiency:\n\n- ☕ **Programming Languages**: Core Java, SQL, JavaScript (ES6+), HTML5, CSS3\n- 🍃 **Backend & Frameworks**: Spring Boot, Spring Framework, Spring MVC, Spring Data JPA, RESTful APIs (REST API), Microservices, JDBC, Node.js, Express.js\n- ☁️ **Cloud & Data Engineering**: Google Cloud Platform (GCP), Apache Airflow, Cloud Composer, BigQuery, ETL Data Pipelines, GenAI\n- 🗄️ **Databases & Frontend**: Microsoft SQL Server, MongoDB, Relational & NoSQL Schema Design, Query Optimization, React.js\n- 🛠️ **Tools & CS Fundamentals**: Git, Postman, CI/CD Pipelines, Data Structures and Algorithms (DSA), Object-Oriented Programming (OOP), Agile / Scrum, Root Cause Analysis (RCA)",
       links: [
         { label: "📂 Explore Projects", url: "#projects", type: "internal" },
         { label: "📜 View Certifications", url: "#certifications", type: "internal" },
         { label: "📥 Download Resume", url: RESUME_URL, type: "download" }
       ],
-      suggestions: ["What projects did he build with Java?", "Tell me about his certifications", "What is his experience at Capgemini?"]
+      suggestions: ["What projects did he build?", "Tell me about his certifications", "What is his experience at Capgemini?"]
     };
   }
 
   // 7. Projects
-  if (matchesAny(q, "project", "projects", "portfolio", "electricity", "billing", "employee management", "website", "built", "app", "application")) {
+  if (matchesAny(q, "project", "projects", "portfolio", "employee management", "website", "built", "app", "application")) {
     return {
-      reply: "### 🚀 Featured Engineering Projects\n\n**1. Electricity Billing System** *(Java, Swing, MongoDB)*\n- Desktop management system for customer utility records, tariffs, meter readings, and automated billing.\n- Full CRUD with MongoDB persistence.\n\n**2. Employee Management Website** *(Node.js, Express.js, MongoDB, HTML5, CSS3)*\n- Full-stack CRUD application for employee records, department classification, and RESTful APIs.\n\n**3. Cloud Data Pipeline Optimizer** *(GCP, Apache Airflow / Cloud Composer, BigQuery)*\n- Slashed runtime from **90 minutes down to 90 seconds (60x speedup)** by parallelizing DAG tasks.",
+      reply: "### 🚀 Featured Engineering Projects\n\n**1. Employee Management System** *(Node.js, Express.js, MongoDB | Mar 2023)*\n- Full-stack employee management application featuring RESTful CRUD APIs and a responsive frontend interface.\n\n**2. Cloud Data Pipeline Optimizer** *(GCP, Cloud Composer, Apache Airflow, BigQuery)*\n- Refactored Apache Airflow DAG architecture and parallelized ETL task execution, slashing latency from **90 minutes to 90 seconds (60x speedup)**.\n\n**3. Microsoft Graph API Sync Engine** *(Java, Spring Boot, Microsoft Graph API, OAuth 2.0)*\n- Migrated legacy SharePoint file-transfer schedulers to **Microsoft Graph API (OAuth 2.0)** ahead of Microsoft's April 2026 legacy auth deprecation.",
       links: [
         { label: "💼 View GitHub Profile", url: GITHUB_URL, type: "external" },
         { label: "📄 View Resume for Details", url: RESUME_URL, type: "download" }
@@ -563,7 +563,7 @@ function getClientSideBotResponse(rawQuery) {
 
   // Fallback
   return {
-    reply: `### 💡 Information regarding "${escapeHtml(rawQuery)}":\n\nAditya Raj is a **Senior Software Engineer** at **Capgemini** in Bengaluru with 2+ years of enterprise experience in Java, Spring Boot, GCP, and AppSheet.\n\nYou can ask about his **Work Experience at Capgemini**, **60x Pipeline Optimization**, **Technical Skills**, **Certifications**, **Education at LPU**, or request his **Contact Info & Resume**!`,
+    reply: `### 💡 Information regarding "${escapeHtml(rawQuery)}":\n\nAditya Raj is a **Backend / Senior Software Engineer** at **Capgemini** in Bengaluru with 2+ years of enterprise experience in Java, Spring Boot, Microservices, GCP, and distributed pipelines.\n\nYou can ask about his **Work Experience at Capgemini**, **60x Pipeline Optimization**, **Technical Skills**, **Certifications**, **Education at LPU**, or request his **Contact Info & Resume**!`,
     links: [
       { label: "📄 Download Resume", url: RESUME_URL, type: "download" },
       { label: "💼 Connect on LinkedIn", url: LINKEDIN_URL, type: "external" },
