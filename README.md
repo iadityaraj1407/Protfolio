@@ -12,7 +12,7 @@ A state-of-the-art personal portfolio application built in **modern Java (JDK 26
    - **Hero Section**: Showcases Aditya's portrait (`me.png`), glowing ambient background, dynamic typewriter role title, and immediate CTAs.
    - **Metrics Ribbon**: 2+ Years Exp, 60x Pipeline Acceleration, 7+ Enterprise Apps, 99%+ Uptime, 500+ LeetCode/GFG Problems Solved, 200+ Production Incidents Resolved.
    - **About Me**: Narrative on enterprise systems engineering, cloud architectures, and governance.
-   - **Work Experience**: Interactive timeline detailing roles at **Capgemini** (*Senior Software Engineer & Software Engineer for Client: APTIV / Versigent*) and **Celebal Technology** (*Node.js Developer Intern*).
+   - **Work Experience**: Interactive timeline detailing roles at **Capgemini** (*Senior Software Engineer & Software Engineer*) and **Celebal Technology** (*Node.js Developer Intern*).
    - **Technical Skills Matrix**: Filterable grid (Languages & Backend, Cloud & Data, Databases & Frontend, Tools & Fundamentals) with proficiency ratings.
    - **Projects Showcase**: Employee Management System (Node.js, Express, MongoDB), Cloud Data Pipeline Optimizer (GCP Cloud Composer, Airflow, BigQuery), and Microsoft Graph API Sync Engine (Java, Spring Boot, OAuth 2.0).
    - **Certifications & Accreditations**: Capgemini Certified Java Full Stack (React), Microsoft Azure AI Fundamentals (AI-900), Microsoft Azure Fundamentals (AZ-900), AWS Certified Cloud Practitioner, and Capgemini 'Champion' recognition.

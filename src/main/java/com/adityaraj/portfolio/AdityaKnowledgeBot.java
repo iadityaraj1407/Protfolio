@@ -35,7 +35,7 @@ public class AdityaKnowledgeBot {
         if (matchesAny(q, "resume", "cv", "curriculum vitae", "download resume", "view resume", "pdf", "profile doc")) {
             return new BotResponse(
                 "### 📄 Aditya Raj's Resume\n\n" +
-                "You can view or download Aditya's official resume directly right here. It highlights his **2+ years of experience** as a Backend / Senior Software Engineer at Capgemini serving 2,000+ users, expertise in Java, Spring Boot, Microservices, GCP, and 60x Airflow pipeline optimization achievements.",
+                "You can view or download Aditya's official resume directly right here. It highlights his **2+ years of experience** as a Backend / Senior Software Engineer at Capgemini, expertise in Java, Spring Boot, Microservices, GCP, and 60x Airflow pipeline optimization achievements.",
                 List.of(
                     new ActionLink("📥 Download Resume (PDF)", RESUME_URL, "download"),
                     new ActionLink("🔗 View LinkedIn Profile", LINKEDIN_URL, "external")
@@ -68,7 +68,7 @@ public class AdityaKnowledgeBot {
         if (matchesAny(q, "60x", "airflow", "cloud composer", "optimization", "optimise", "pipeline", "speedup", "dag", "performance", "achievement", "award", "champion", "oauth", "graph api")) {
             return new BotResponse(
                 "### ⚡ 60x Pipeline Acceleration & Major Achievements\n\n" +
-                "Aditya engineered standout performance optimizations and critical migrations at **Capgemini** (Client: APTIV / Versigent):\n\n" +
+                "Aditya engineered standout performance optimizations and critical migrations at **Capgemini**:\n\n" +
                 "1. 🚀 **60x GCP Data Pipeline Optimization**:\n" +
                 "   - Refactored Apache Airflow (Cloud Composer) DAG architecture and parallelized ETL task execution on Google Cloud Platform (GCP).\n" +
                 "   - Cut end-to-end processing latency **by 60x (90 minutes down to 90 seconds)**.\n\n" +
@@ -77,7 +77,7 @@ public class AdityaKnowledgeBot {
                 "3. 🏆 **Capgemini 'Champion' Award**:\n" +
                 "   - Earned the Capgemini 'Champion' recognition for technical delivery across a 20+ member engineering team.\n\n" +
                 "4. 🛠️ **Production Reliability & Incident Management**:\n" +
-                "   - Resolved **200+ production incidents** via root cause analysis (RCA) and deployed automated safeguards, reducing recurring failures by **30%** while sustaining **99%+ uptime** across 7+ enterprise Java Spring Boot & cloud workflow apps serving **2,000+ users**.",
+                "   - Resolved **200+ production incidents** via root cause analysis (RCA) and deployed automated safeguards, reducing recurring failures by **30%** while sustaining **99%+ uptime** across 7+ enterprise Java Spring Boot & cloud workflow apps.",
                 List.of(
                     new ActionLink("📄 Verify in Resume", RESUME_URL, "download"),
                     new ActionLink("💼 View Experience on LinkedIn", LINKEDIN_URL, "external")
@@ -86,20 +86,20 @@ public class AdityaKnowledgeBot {
             );
         }
 
-        // 5. Work Experience / Companies (Capgemini, Aptiv, Celebal)
-        if (matchesAny(q, "experience", "work", "job", "career", "company", "companies", "capgemini", "aptiv", "celebal", "versigent", "senior software engineer", "history", "role", "current role")) {
+        // 5. Work Experience / Companies (Capgemini, Celebal)
+        if (matchesAny(q, "experience", "work", "job", "career", "company", "companies", "capgemini", "celebal", "senior software engineer", "history", "role", "current role")) {
             return new BotResponse(
                 "### 💼 Professional Experience Overview (2+ Years)\n\n" +
                 "Aditya Raj is a **Backend / Senior Software Engineer** with expertise across Java, Spring Boot, Microservices, and distributed GCP pipelines:\n\n" +
-                "**1. Capgemini — Senior Software Engineer** *(Client: APTIV / Versigent)*\n" +
+                "**1. Capgemini — Senior Software Engineer**\n" +
                 "*Bengaluru, India | Jul 2026 – Present*\n" +
                 "- Refactored Apache Airflow (Cloud Composer) DAG architecture and parallelized ETL tasks on GCP, cutting latency by **60x (90 minutes to 90 seconds)**.\n" +
                 "- Migrated legacy SharePoint file-transfer schedulers to **Microsoft Graph API (OAuth 2.0)** ahead of April 2026 deprecation.\n" +
-                "- Maintained and enhanced **7+ enterprise Java Spring Boot & cloud workflow applications** serving **2,000+ users** with **99%+ uptime**.\n" +
+                "- Maintained and enhanced **7+ enterprise Java Spring Boot & cloud workflow applications** with **99%+ uptime**.\n" +
                 "- Resolved **200+ production incidents** via RCA and automated safeguards, reducing recurring failures by **30%**.\n\n" +
-                "**2. Capgemini — Software Engineer** *(Client: APTIV)*\n" +
+                "**2. Capgemini — Software Engineer**\n" +
                 "*Bengaluru, India | Oct 2024 – Jun 2026*\n" +
-                "- Engineered scalable backend services and business workflow integrations using **Java, Spring Boot, RESTful APIs, and SQL** for **2,000+ enterprise users**.\n" +
+                "- Engineered scalable backend services and business workflow integrations using **Java, Spring Boot, RESTful APIs, and SQL**.\n" +
                 "- Integrated **3+ external REST APIs** and third-party services to automate data ingestion pipelines.\n" +
                 "- Reviewed pull requests, enforced OOP standards, and contributed to CI/CD pipelines across a **20+ member engineering team**, earning the **Capgemini 'Champion' recognition**.\n\n" +
                 "**3. Celebal Technology — Node.js Developer Intern**\n" +
@@ -166,7 +166,7 @@ public class AdityaKnowledgeBot {
                 "4. 🟧 **AWS Certified Cloud Practitioner**\n" +
                 "   - Comprehensive understanding of Amazon Web Services cloud infrastructure, IAM, billing, and core services.\n\n" +
                 "5. 🎖️ **Capgemini 'Champion' Award**\n" +
-                "   - Honored for exceptional software engineering contributions and client satisfaction on the APTIV account.",
+                "   - Honored for exceptional software engineering contributions and enterprise delivery excellence.",
                 List.of(
                     new ActionLink("📄 Download Resume with Credentials", RESUME_URL, "download"),
                     new ActionLink("💼 View LinkedIn Licenses", LINKEDIN_URL, "external")
@@ -214,7 +214,7 @@ public class AdityaKnowledgeBot {
                 "### 👋 Meet Aditya Raj\n\n" +
                 "Aditya Raj is a **Backend / Senior Software Engineer** based in **Bengaluru, Karnataka, India**, specializing in **Java, Spring Boot, Microservices, Google Cloud Platform (GCP), and distributed ETL pipelines**.\n\n" +
                 "**Key Highlights:**\n" +
-                "- 💼 **2+ Years of Enterprise Experience** at **Capgemini** serving **2,000+ users** for global clients (APTIV / Versigent).\n" +
+                "- 💼 **2+ Years of Enterprise Experience** at **Capgemini** delivering enterprise backend and cloud solutions.\n" +
                 "- ⚡ **Proven Impact**: Reduced Apache Airflow pipeline latency by **60x (90 mins ➔ 90 secs)**, sustained **99%+ uptime** across 7+ production systems, and resolved **200+ incidents** cutting recurring failures by 30%.\n" +
                 "- 🛡️ **Modernization Leader**: Migrated legacy SharePoint file-transfer schedulers to **Microsoft Graph API (OAuth 2.0)** ahead of April 2026 deprecation.\n" +
                 "- 📜 **Certified Specialist**: Capgemini Java Full Stack (React), AWS Cloud Practitioner, Azure AZ-900, and Azure AI-900.\n" +
@@ -236,7 +236,7 @@ public class AdityaKnowledgeBot {
     private static BotResponse getGreetingResponse() {
         return new BotResponse(
             "### 👋 Hello! I'm Aditya's AI Assistant\n\n" +
-            "I know every detail about **Aditya Raj** — his work as **Senior Software Engineer at Capgemini (Client: APTIV / Versigent)**, backend expertise in **Java, Spring Boot, Microservices, GCP & Distributed Pipelines**, major achievements like his **60x Apache Airflow speedup**, certifications, projects, and contact info!\n\n" +
+            "I know every detail about **Aditya Raj** — his work as **Senior Software Engineer at Capgemini**, backend expertise in **Java, Spring Boot, Microservices, GCP & Distributed Pipelines**, major achievements like his **60x Apache Airflow speedup**, certifications, projects, and contact info!\n\n" +
             "What would you like to know about Aditya?",
             List.of(
                 new ActionLink("📄 Download Resume", RESUME_URL, "download"),
@@ -256,9 +256,9 @@ public class AdityaKnowledgeBot {
     private static BotResponse getFallbackResponse(String query) {
         return new BotResponse(
             "### 💡 Here is what I know regarding \"" + escapeQuery(query) + "\":\n\n" +
-            "Aditya Raj is a **Backend / Senior Software Engineer** at **Capgemini** in Bengaluru with 2+ years of enterprise experience building and scaling Java Spring Boot, Microservices, and GCP distributed pipeline systems for 2,000+ users.\n\n" +
+            "Aditya Raj is a **Backend / Senior Software Engineer** at **Capgemini** in Bengaluru with 2+ years of enterprise experience building and scaling Java Spring Boot, Microservices, and GCP distributed pipeline systems.\n\n" +
             "You can ask me specifically about:\n" +
-            "- 💼 **Work Experience**: Capgemini (APTIV / Versigent) & Celebal Technology\n" +
+            "- 💼 **Work Experience**: Capgemini & Celebal Technology\n" +
             "- ⚡ **Achievements**: 60x Apache Airflow pipeline optimization, 200+ incidents resolved, SharePoint to Microsoft Graph API (OAuth 2.0) migration\n" +
             "- 🛠️ **Tech Stack**: Java, Spring Boot, Microservices, GCP, Apache Airflow, Cloud Composer, BigQuery, SQL Server, MongoDB, React.js, Node.js\n" +
             "- 📜 **Certifications**: Capgemini Java Full Stack (React), AWS Cloud Practitioner, Azure AZ-900, Azure AI-900\n" +

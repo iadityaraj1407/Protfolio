@@ -114,7 +114,6 @@ public class AdityaHttpHandler implements HttpHandler {
           "stats": {
             "experience": "2+ Years",
             "speedup": "60x GCP Optimization",
-            "usersServed": "2,000+ Enterprise Users",
             "appsMaintained": "7+ Production Systems",
             "uptime": "99%+",
             "dsaSolved": "500+ LeetCode/GFG",
